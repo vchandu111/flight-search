@@ -1,0 +1,5 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="24" cy="24" r="18" fill="#10B981" stroke="#059669" stroke-width="1.5"/>
+  <text x="24" y="30" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="white" text-anchor="middle">%</text>
+  <path d="M12 24 Q 18 18, 24 24 T 36 24" stroke="#D1D5DB" stroke-width="1.5" stroke-dasharray="3 3" fill="none" opacity="0.5"/>
+</svg>
